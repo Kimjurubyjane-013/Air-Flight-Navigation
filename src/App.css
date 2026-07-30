@@ -1,0 +1,360 @@
+/* =============================================
+   App Shell
+   ============================================= */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =============================================
+   Header
+   ============================================= */
+
+.header {
+  padding: 20px 25px 0;
+  text-align: center;
+}
+
+.header__title {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.header__subtitle {
+  margin: 2px 0 12px;
+  font-size: 18px;
+  color: var(--color-text-muted);
+}
+
+.accent-bar {
+  display: flex;
+  height: 3px;
+  margin: 0 200px 15px;
+}
+
+.accent-bar__half {
+  flex: 1;
+}
+
+.accent-bar__half--blue {
+  background: var(--color-accent-blue);
+}
+
+.accent-bar__half--purple {
+  background: var(--color-accent-purple);
+}
+
+/* =============================================
+   Main Frame
+   ============================================= */
+
+.main-frame {
+  flex: 1;
+  display: flex;
+  align-items: stretch;
+  gap: 15px;
+  padding: 5px 25px 20px;
+}
+
+/* =============================================
+   Card
+   ============================================= */
+
+.card {
+  border-radius: 16px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-header__bar {
+  width: 4px;
+  height: 20px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.section-header__label {
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+/* =============================================
+   LEFT PANEL (Input Card)
+   ============================================= */
+
+.input-card {
+  width: 330px;
+  flex-shrink: 0;
+  padding: 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.field-area {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.field-label {
+  display: block;
+  font-size: 16px;
+  color: var(--color-text-muted);
+  margin-bottom: 6px;
+}
+
+.field-group {
+  margin-bottom: 14px;
+}
+
+.field-input,
+.field-select {
+  width: 100%;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 17px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.field-input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.field-input:focus,
+.field-select:focus {
+  border-color: var(--color-accent-blue);
+}
+
+.field-select {
+  appearance: none;
+  background-image: linear-gradient(
+      45deg,
+      transparent 50%,
+      var(--color-accent-blue) 50%
+    ),
+    linear-gradient(135deg, var(--color-accent-blue) 50%, transparent 50%);
+  background-position: calc(100% - 18px) center, calc(100% - 13px) center;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.button-area {
+  padding-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  height: 48px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn--primary {
+  background: var(--color-accent-blue);
+  color: #ffffff;
+}
+
+.btn--primary:hover {
+  background: var(--color-accent-blue-hover);
+}
+
+.btn--outline {
+  height: 42px;
+  background: transparent;
+  color: var(--color-accent-purple);
+  border: 2px solid var(--color-accent-purple);
+}
+
+.btn--outline:hover {
+  background: var(--color-surface-alt);
+}
+
+/* =============================================
+   RIGHT SIDE
+   ============================================= */
+
+.right-frame {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-width: 0;
+}
+
+/* =============================================
+   RESULTS CARD
+   ============================================= */
+
+.results-card {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.results-header-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.profile-pill {
+  margin-left: 14px;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.stat-chip {
+  border-radius: 10px;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  padding: 14px 8px 14px;
+  text-align: center;
+}
+
+.stat-chip__value {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.stat-chip__label {
+  margin-top: 2px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+  letter-spacing: 0.02em;
+}
+
+.result-text {
+  flex: 1;
+  min-height: 180px;
+  max-height: 320px;
+  overflow-y: auto;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-family: var(--font-mono);
+  font-size: 16px;
+  color: var(--color-text);
+  white-space: pre-wrap;
+  margin: 0;
+}
+
+.result-text--empty {
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* =============================================
+   VISUALIZATION CARD
+   ============================================= */
+
+.viz-card {
+  flex: 2;
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  min-height: 320px;
+}
+
+.viz-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.viz-pill {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 700;
+  background: var(--color-surface-alt);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.viz-frame {
+  flex: 1;
+  position: relative;
+  border-radius: 10px;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.viz-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 18px;
+  color: var(--color-text-muted);
+  white-space: pre-line;
+  padding: 20px;
+}
+
+.viz-canvas-wrap {
+  position: absolute;
+  inset: 0;
+}
+
+/* =============================================
+   Responsive
+   ============================================= */
+
+@media (max-width: 900px) {
+  .main-frame {
+    flex-direction: column;
+  }
+
+  .input-card {
+    width: 100%;
+  }
+
+  .accent-bar {
+    margin: 0 40px 15px;
+  }
+
+  .stats-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+}

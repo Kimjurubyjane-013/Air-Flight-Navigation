@@ -1,0 +1,79 @@
+.vector-viz {
+  position: absolute;
+  inset: 0;
+}
+
+.vector-viz__canvas {
+  position: absolute;
+  inset: 0;
+  cursor: grab;
+}
+
+.vector-viz__canvas:active {
+  cursor: grabbing;
+}
+
+.vector-viz__title {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text);
+  pointer-events: none;
+  line-height: 1.4;
+}
+
+.vector-viz__legend {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: rgba(20, 23, 38, 0.7);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 8px 10px;
+  pointer-events: none;
+}
+
+.vector-viz__legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.vector-viz__legend-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.vector-viz__axis-label {
+  position: absolute;
+  font-size: 13px;
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.vector-viz__axis-label--x {
+  bottom: 10px;
+  right: 12px;
+}
+
+.vector-viz__axis-label--y {
+  bottom: 10px;
+  left: 12px;
+}
+
+.vector-viz__axis-label--z {
+  top: 10px;
+  right: 12px;
+}

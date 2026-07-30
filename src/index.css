@@ -1,0 +1,57 @@
+/* =============================================
+   Design Tokens
+   (single source of truth for the theme -
+   change a color here and it updates
+   everywhere it is used)
+   ============================================= */
+
+:root {
+  --color-bg: #0a0c16;
+  --color-surface: #141726;
+  --color-surface-alt: #1b1f33;
+  --color-border: #2a2f45;
+
+  --color-text: #eef0fa;
+  --color-text-muted: #9498b3;
+
+  --color-accent-blue: #5b7fff;
+  --color-accent-blue-hover: #4a6ae0;
+
+  --color-accent-purple: #a06bff;
+  --color-accent-purple-hover: #8b52f5;
+
+  --color-success: #34d399;
+  --color-warning: #fbbf24;
+  --color-danger: #f87171;
+
+  --font-family: "Segoe UI", "Consolas", system-ui, -apple-system,
+    sans-serif;
+  --font-mono: "Consolas", "SFMono-Regular", Menlo, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+select {
+  font-family: inherit;
+}
